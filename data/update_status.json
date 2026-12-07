@@ -1,29 +1,29 @@
 {
   "engine": "F9-A",
-  "updated_at": "2026-12-05T04:36:04.350567+00:00",
+  "updated_at": "2026-12-07T20:57:33.511125+00:00",
   "updated": [
     {
       "ticker": "DRAM",
-      "asof": "2026-12-04",
-      "rows": 171,
+      "asof": "2026-12-07",
+      "rows": 172,
       "state": "HOLD_1"
     },
     {
       "ticker": "NVDA",
-      "asof": "2026-12-04",
-      "rows": 1741,
+      "asof": "2026-12-07",
+      "rows": 1742,
       "state": "HOLD_2"
     },
     {
       "ticker": "MU",
-      "asof": "2026-12-04",
-      "rows": 1741,
+      "asof": "2026-12-07",
+      "rows": 1742,
       "state": "HOLD_2"
     },
     {
       "ticker": "AMD",
-      "asof": "2026-12-04",
-      "rows": 1741,
+      "asof": "2026-12-07",
+      "rows": 1742,
       "state": "HOLD_1"
     }
   ],
