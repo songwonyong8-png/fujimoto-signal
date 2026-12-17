@@ -1,6 +1,6 @@
 {
   "engine": "F9-A",
-  "updated_at": "2026-12-17T03:24:20.071695+00:00",
+  "updated_at": "2026-12-17T14:33:02.593786+00:00",
   "updated": [
     {
       "ticker": "DRAM",
@@ -10,20 +10,20 @@
     },
     {
       "ticker": "NVDA",
-      "asof": "2026-12-16",
-      "rows": 1749,
-      "state": "WAIT_RSI"
+      "asof": "2026-12-17",
+      "rows": 1750,
+      "state": "BUY_SIGNAL"
     },
     {
       "ticker": "MU",
-      "asof": "2026-12-16",
-      "rows": 1749,
+      "asof": "2026-12-17",
+      "rows": 1750,
       "state": "HOLD_2"
     },
     {
       "ticker": "AMD",
-      "asof": "2026-12-16",
-      "rows": 1749,
+      "asof": "2026-12-17",
+      "rows": 1750,
       "state": "HOLD_1"
     }
   ],
